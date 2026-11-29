@@ -253,7 +253,7 @@ done
 cmd "fill $((SX+1)) $SY $((SZ+1)) $((SX+16)) $SY $((SZ+16)) minecraft:stone"
 cmd "fill $((SX+23)) $SY $((SZ+1)) $((SX+38)) $SY $((SZ+16)) ztones:agon_0"
 c tp $((SX+19)).5 $((SY+30)) $((SZ+8)).5 >/dev/null; cmd "gamemode spectator"
-c wait 1600 >/dev/null
+c wait 2800 >/dev/null
 stone=$(c command "execute if entity @e[type=!player,x=$((SX+1)),y=$((SY+1)),z=$((SZ+1)),dx=15,dy=2,dz=15]")
 agon=$(c command "execute if entity @e[type=!player,x=$((SX+23)),y=$((SY+1)),z=$((SZ+1)),dx=15,dy=2,dz=15]")
 echo "  mobs on stone: $(echo "$stone" | grep -o '"result":[0-9]*'); on Agon: $(echo "$agon" | grep -o '"result":[0-9]*')"

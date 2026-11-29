@@ -253,6 +253,7 @@ ZH_MADE = {
 
 ZH_PAGES = {
     "index.md": ("Ztones", "# Ztones\n\nZtones 添加了 **36 种装饰石头**，每种有 16 种图案，另有一些实用的方块和工具。\n\n"
+                 "<GameScene zoom=\"3\" interactive={true}>\n  <ImportStructure src=\"scenes/overview.snbt\" />\n</GameScene>\n\n"
                  "- [装饰石头](stones/index.md)：全部 36 种及其 16 种变种\n- [切换变种](variants.md)：按住 Ctrl 滚动鼠标滚轮，或用 Ofanix 合成\n"
                  "- 方块：[极光石](aurora.md)、[花园土](clean_dirt.md)、[平板灯](flat_lamp.md)、[加速板](booster.md)\n"
                  "- 物品：[迷你煤炭](mini_coal.md)、[味精药丸](hunger_pill.md)、[钻石Zane](diamond_zane.md)、[飞溅斧](splat_axe.md)、"
