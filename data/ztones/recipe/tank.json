@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ttt",
+    "tmt",
+    "ttt"
+  ],
+  "key": {
+    "t": "#ztones:tile",
+    "m": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "ztones:tank_0",
+    "count": 8
+  }
+}

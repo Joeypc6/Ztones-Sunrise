@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ztones:totem_tool",
+          "weight": 27
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 973
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ztones:ofanix",
+          "weight": 27
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 973
+        }
+      ]
+    }
+  ]
+}

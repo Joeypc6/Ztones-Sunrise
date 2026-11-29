@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ttt",
+    "tmt",
+    "ttt"
+  ],
+  "key": {
+    "t": "#ztones:tile",
+    "m": "ztones:aurora"
+  },
+  "result": {
+    "id": "ztones:agon_0",
+    "count": 8
+  }
+}

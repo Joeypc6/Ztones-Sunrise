@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "ztones:block/clean_dirt_top",
+    "side": "ztones:block/clean_dirt",
+    "bottom": "ztones:block/clean_dirt"
+  }
+}

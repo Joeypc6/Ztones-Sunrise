@@ -1,0 +1,20 @@
+id = "ztones"
+name = "Ztones"
+version = "1.0.0"
+description = "36 kinds of decorative stone in 16 patterns each, flat lamps, a booster pad, garden soil and odd tools (the Ofanix pocket crafting table, Terrain Eater, Totem Tool). A port of Ztones (GTNH's Ztones-Unofficial, MIT) to Sunrise."
+authors = ["Joeypc6", "OneEyeMaker", "riciJak"]
+side = "both"
+license = "MIT"
+credits = "Sunrise port by Joeypc6, from GT New Horizons' Ztones-Unofficial by OneEyeMaker (MIT), a rewrite of riciJak's original Ztones (art by riciJak)."
+homepage = "https://github.com/Joeypc6/Ztones-Sunrise"
+issues = "https://github.com/Joeypc6/Ztones-Sunrise/issues"
+
+[dependencies]
+# The W guide (pages in assets/ztones/ae2guide), drawn by the shared GuideME library when installed.
+guideme = { version = "^0.1", optional = true }
+
+[native]
+game = "26.3"
+# Pinned to Sunrise Dev ba1f24e (the registry's release base).
+sunrise = "ba1f24e4ad41246b558230aa665539dc768b1287"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

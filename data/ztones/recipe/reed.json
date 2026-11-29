@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ttt",
+    "tmt",
+    "ttt"
+  ],
+  "key": {
+    "t": "#ztones:tile",
+    "m": "minecraft:sugar_cane"
+  },
+  "result": {
+    "id": "ztones:reed_0",
+    "count": 8
+  }
+}

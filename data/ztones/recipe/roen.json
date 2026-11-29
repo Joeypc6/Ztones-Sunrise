@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ttt",
+    "tmt",
+    "ttt"
+  ],
+  "key": {
+    "t": "#ztones:tile",
+    "m": [
+      "minecraft:sandstone",
+      "minecraft:chiseled_sandstone",
+      "minecraft:cut_sandstone"
+    ]
+  },
+  "result": {
+    "id": "ztones:roen_0",
+    "count": 8
+  }
+}

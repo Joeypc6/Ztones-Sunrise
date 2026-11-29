@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "zzz",
+    "zmz",
+    "zzz"
+  ],
+  "key": {
+    "z": "minecraft:terracotta",
+    "m": "ztones:aurora"
+  },
+  "result": {
+    "id": "ztones:cray_0",
+    "count": 16
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:stone",
+  "properties": {
+    "hardness": 1.5,
+    "explosion_resistance": 7.2,
+    "sounds": "minecraft:snow_block",
+    "requires_tool": true,
+    "spawn_rule": "never"
+  }
+}

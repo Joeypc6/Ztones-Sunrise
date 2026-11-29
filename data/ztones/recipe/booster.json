@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "rr"
+  ],
+  "key": {
+    "r": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "ztones:booster",
+    "count": 9
+  }
+}

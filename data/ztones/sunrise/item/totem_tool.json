@@ -1,0 +1,8 @@
+{
+  "template": "minecraft:diamond",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 360,
+    "minecraft:damage": 0
+  }
+}

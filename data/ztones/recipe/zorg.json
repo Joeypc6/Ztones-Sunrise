@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "zzz",
+    "zmz",
+    "zzz"
+  ],
+  "key": {
+    "z": "ztones:ztyl_5",
+    "m": "ztones:aurora"
+  },
+  "result": {
+    "id": "ztones:zorg_0",
+    "count": 8
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "igi",
+    "gGg",
+    "igi"
+  ],
+  "key": {
+    "i": "minecraft:iron_ingot",
+    "g": "minecraft:glass",
+    "G": "minecraft:glowstone_dust"
+  },
+  "result": {
+    "id": "ztones:flat_lamp",
+    "count": 16
+  }
+}

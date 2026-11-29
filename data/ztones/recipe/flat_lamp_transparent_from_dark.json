@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "ztones:flat_lamp_dark"
+  ],
+  "result": {
+    "id": "ztones:flat_lamp_transparent",
+    "count": 1
+  }
+}

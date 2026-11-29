@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:slime_ball",
+    "minecraft:rotten_flesh",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "ztones:hunger_pill",
+    "count": 1
+  }
+}

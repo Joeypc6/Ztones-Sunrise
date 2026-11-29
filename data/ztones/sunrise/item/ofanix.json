@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:diamond",
+  "crafting_remainder": "ztones:ofanix",
+  "max_stack_size": 1
+}

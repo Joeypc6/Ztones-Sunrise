@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ttt",
+    "tmt",
+    "ttt"
+  ],
+  "key": {
+    "t": "#ztones:tile",
+    "m": "minecraft:soul_sand"
+  },
+  "result": {
+    "id": "ztones:kryp_0",
+    "count": 8
+  }
+}

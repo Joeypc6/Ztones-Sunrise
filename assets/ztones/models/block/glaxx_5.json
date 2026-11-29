@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ztones:block/glaxx/glaxx_5"
+  },
+  "render_type": "minecraft:translucent"
+}

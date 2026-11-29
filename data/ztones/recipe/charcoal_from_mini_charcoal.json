@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ccc",
+    "c c",
+    "ccc"
+  ],
+  "key": {
+    "c": "ztones:mini_charcoal"
+  },
+  "result": {
+    "id": "minecraft:charcoal",
+    "count": 1
+  }
+}

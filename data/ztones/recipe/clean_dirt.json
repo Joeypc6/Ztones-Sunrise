@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ddd",
+    "dws",
+    "sss"
+  ],
+  "key": {
+    "d": [
+      "minecraft:dirt",
+      "minecraft:coarse_dirt",
+      "minecraft:podzol"
+    ],
+    "s": [
+      "minecraft:sand",
+      "minecraft:red_sand"
+    ],
+    "w": "minecraft:wheat_seeds"
+  },
+  "result": {
+    "id": "ztones:clean_dirt",
+    "count": 8
+  }
+}

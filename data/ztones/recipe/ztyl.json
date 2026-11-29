@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ttt",
+    "cti",
+    "ttt"
+  ],
+  "key": {
+    "t": "#ztones:tile",
+    "c": "minecraft:coal_block",
+    "i": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "ztones:ztyl_0",
+    "count": 32
+  }
+}

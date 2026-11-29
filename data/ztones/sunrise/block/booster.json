@@ -1,0 +1,13 @@
+{
+  "template": "minecraft:white_carpet",
+  "properties": {
+    "hardness": 0.0,
+    "explosion_resistance": 7.2,
+    "sounds": "minecraft:stone",
+    "ignited_by_lava": false,
+    "spawn_rule": "never"
+  },
+  "collision_shapes": {
+    "default": []
+  }
+}
