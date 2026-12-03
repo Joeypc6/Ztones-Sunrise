@@ -215,8 +215,10 @@ pub(crate) fn booster_tick(host: &mut dyn ServerHost) {
         if let Some(k) = speed {
             let _ = LivingRef::new(e).add_effect(host, &ActiveEffect::new(k, 32, 3, false, true, true));
         }
-        if let Some(v) = e.velocity(&*host) {
-            let _ = e.set_velocity(host, [v[0] * 1.5, v[1], v[2] * 1.5]);
+        if let Some(v) = e.delta_movement(&*host)
+            && e.set_delta_movement(host, [v[0] * 1.5, v[1], v[2] * 1.5]).is_ok()
+        {
+            let _ = e.sync_velocity(host);
         }
     }
 }
