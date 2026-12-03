@@ -1,5 +1,4 @@
-# Every art file the mod needs, at its path in an art set (16x16 PNGs; the sound is Ogg Vorbis).
-sounds/booster.ogg
+# Every art file the mod needs, at its path in an art set (16x16 PNGs).
 textures/block/agon/agon_0.png
 textures/block/agon/agon_1.png
 textures/block/agon/agon_10.png

@@ -3,7 +3,10 @@
     "category": "player",
     "subtitle": "subtitles.ztones.booster",
     "sounds": [
-      "ztones:booster"
+      {
+        "name": "minecraft:entity.breeze.jump",
+        "type": "event"
+      }
     ]
   }
 }

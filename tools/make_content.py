@@ -5,7 +5,7 @@ GTNH 1.7.10 source (github.com/GTNewHorizons/Ztones-Unofficial, MIT) checked out
 own: `Ztones:tile.agonBlock` meta 3 is `ztones:agon_3`, `Ztones:stoneTile` meta n is `ztones:tile_n` and
 `Ztones:tile.glaxx` meta n is `ztones:glaxx_n` (MAPPING.md lists every id).
 
-Usage: python tools/make_content.py [<ztones-src>] [--import-art]   (writes assets/ and data/ next to tools/)
+Usage: [ZTONES_SRC=<ztones-src>] [ZTONES_ART=<set>] python tools/make_content.py [--import-art [DIR]]   (writes assets/ and data/ next to tools/)
 """
 
 import json
@@ -14,12 +14,13 @@ import shutil
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else os.path.join(ROOT, "..", "deps", "ztones-src")
+SRC = os.environ.get("ZTONES_SRC") or os.path.join(ROOT, "..", "deps", "ztones-src")
 RES = os.path.join(SRC, "src", "main", "resources", "assets", "ztones")
 # The art layer: textures and sounds at their 26.3 paths (art/<set>/textures/block/aurora.png ...). `original` is
 # riciJak's art, imported from the source by --import-art, for local tests only (all rights reserved); a permitted or
 # redrawn set is a folder beside it with the same files (art/MANIFEST.txt), chosen with ZTONES_ART=<set>.
-ART = os.path.join(ROOT, "art", os.environ.get("ZTONES_ART", "original"))
+ART_SET = os.environ.get("ZTONES_ART", "redraw")
+ART = os.path.join(ROOT, "art", ART_SET)
 NS = "ztones"
 
 # ZtoneType, in its order (the creative tab's).
@@ -501,11 +502,11 @@ lang_zh[f"subtitles.{NS}.booster"] = "加速板：呼啸"
 lang_zh["guideme.lang_code"] = "zh_cn"
 put(f"assets/{NS}/lang/en_us.json", dict(sorted(lang.items())))
 put(f"assets/{NS}/lang/zh_cn.json", dict(sorted(lang_zh.items())))
+# The original booster.ogg is riciJak's (all rights reserved): the event plays vanilla's breeze jump whoosh instead.
 put(f"assets/{NS}/sounds.json", {"booster": {"category": "player", "subtitle": f"subtitles.{NS}.booster",
-                                             "sounds": [f"{NS}:booster"]}})
+                                             "sounds": [{"name": "minecraft:entity.breeze.jump", "type": "event"}]}})
 
 copies = {
-    "sounds/booster.ogg": "sounds/booster.ogg",
     "textures/blocks/aurora.png": "textures/block/aurora.png",
     "textures/blocks/booster.png": "textures/block/booster.png",
     "textures/blocks/cleanDirt.png": "textures/block/clean_dirt.png",
@@ -541,12 +542,17 @@ def main():
         with open(out, "w" if isinstance(value, str) else "wb", **({"encoding": "utf-8", "newline": "\n"} if isinstance(value, str) else {})) as f:
             f.write(value)
     if "--import-art" in sys.argv:
+        # --import-art [DIR]: a folder laid out as the 1.7.10 assets (textures/blocks/..., textures/items/...), into
+        # art/<ZTONES_ART>/; without DIR, the original from the source checkout (art/original, local tests only).
+        at = sys.argv.index("--import-art")
+        given = sys.argv[at + 1] if len(sys.argv) > at + 1 and not sys.argv[at + 1].startswith("--") else None
+        base = given or RES
         for src, dst in copies.items():
-            out = os.path.join(ROOT, "art", "original", dst)
+            out = os.path.join(ART, dst)
             os.makedirs(os.path.dirname(out), exist_ok=True)
-            shutil.copyfile(os.path.join(RES, src), out)
+            shutil.copyfile(os.path.join(base, src), out)
     with open(os.path.join(ROOT, "art", "MANIFEST.txt"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("# Every art file the mod needs, at its path in an art set (16x16 PNGs; the sound is Ogg Vorbis).\n")
+        f.write("# Every art file the mod needs, at its path in an art set (16x16 PNGs).\n")
         f.write("\n".join(sorted(copies.values())) + "\n")
     missing = [d for d in copies.values() if not os.path.exists(os.path.join(ART, d))]
     if missing:

@@ -1,8 +1,7 @@
 /target/
 /.sunrise*/
 *.smod
-# riciJak's art (all rights reserved): local tests only, never committed or shipped (README "Art").
+# The original textures and sound are for local tests only.
 /art/original/
-/assets/ztones/textures/
 /assets/ztones/sounds/
 /page/*.jpg
