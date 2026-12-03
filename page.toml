@@ -31,9 +31,9 @@ issues = "https://github.com/Joeypc6/Ztones-Sunrise/issues"
 categories = ["decoration"]
 
 [[screenshots]]
-path = "docs/images/glaxx.png"
+path = "page/glaxx.png"
 caption = "Translucent Glaxx blocks beside blue patterned stone and colored masonry."
 
 [[screenshots]]
-path = "docs/images/flat-lamps.png"
+path = "page/flat-lamps.png"
 caption = "Three wall-mounted Flat Lamp variants and a lit panel on an Aurora block."
