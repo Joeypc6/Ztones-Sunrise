@@ -1,28 +1,34 @@
-<!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ztones for Sunrise</title>
-<meta name="description" content="Ztones adds 36 decorative stone sets, Flat Lamps and the Ofanix to Sunrise.">
-<style>
-  :root { color-scheme: dark; }
-  body { margin: 0 auto; padding: 2rem 1.25rem; max-width: 70rem; background: #14151d; color: #f3edf1; font: 1rem/1.6 system-ui, sans-serif; }
-  a { color: #abd4ff; }
-  p { max-width: 72ch; }
-  figure { margin: 1.75rem 0; }
-  img { display: block; width: 100%; height: auto; }
-  figcaption { margin-top: .45rem; color: #d3c9d4; }
-</style>
-<main>
-  <h1>Ztones for Sunrise</h1>
-  <p>36 decorative stone sets with 16 variants each, Flat Lamps, a Booster and the Ofanix pocket crafting table.</p>
-  <p><a href="https://github.com/Joeypc6/Ztones-Sunrise">Project on GitHub</a></p>
-  <h2>Alpha status</h2>
-  <p>This alpha targets Sunrise Dev 814d486 (Minecraft 26.3). Garden Soil supports wheat and saplings. Sugar cane, cactus and bamboo still depend on Sunrise #7250. The optional GuideME integration is unverified on this build. The mob-spawn test was inconclusive because neither test room spawned mobs.</p>
-  <p>Across three matched Windows runs, the active server averaged 0.108 ms/tick above control, slightly over the 0.1 ms budget. Mean active client CPU time was 0.038 ms/frame above control without tracing. With tracing, mean render-thread CPU time was 0.662 ms/frame above control. The 1 ms hitch target remains unverified. The longest active CPU frame was 7.30 ms with Ztones and 6.55 ms in control across the runs. The test did not isolate the source of the spikes or the server overage.</p>
-  <h2>Gallery</h2>
-  <p>In-game captures from the Dev 814d486 candidate used to verify the alpha redraw.</p>
-    <figure><img src="images/glaxx.png" width="2240" height="1260" alt="Translucent Glaxx blocks beside blue patterned stone and colored masonry."><figcaption>Translucent Glaxx blocks beside blue patterned stone and colored masonry.</figcaption></figure>
-    <figure><img src="images/flat-lamps.png" width="2240" height="1260" alt="Three wall-mounted Flat Lamp variants and a lit panel on an Aurora block."><figcaption>Three wall-mounted Flat Lamp variants and a lit panel on an Aurora block.</figcaption></figure>
-</main>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ztones</title><link rel="icon" href="images/icon.png">
+<meta name="description" content="Decorative stone, Flat Lamps and portable crafting for Sunrise.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://joeypc6.github.io/mod-theme.css">
+<style>.hero{background-image:url(images/glaxx.png)}</style></head><body>
+<nav><div class="wrap"><b><img src="images/icon.png" alt="">Ztones</b>
+<a href="#features">Features</a><a href="#gallery">Screenshots</a><a href="#perf">Performance</a><a href="#about">About</a><a href="https://github.com/Joeypc6/Ztones-Sunrise">GitHub</a></div></nav>
+<header class="hero band"><div class="wrap">
+<span class="tag">v1.0.0-alpha.1</span>
+<h1>Ztones</h1><p class="lede">Decorate with 576 stone variants and Flat Lamps, and take a crafting table with you.</p>
+<div class="cta"><a class="btn main" href="https://github.com/Joeypc6/Ztones-Sunrise/releases/tag/v1.0.0-alpha.1">Download alpha</a><a class="btn ghost" href="https://github.com/Joeypc6/Ztones-Sunrise">Source on GitHub</a><a class="btn ghost" href="https://playsunrise.net">Get Sunrise</a></div>
+</div></header>
+<section class="band" id="features"><div class="wrap"><h2>What it adds</h2><div class="feat">
+<div class="card"><h3>Decorative stone</h3><p>36 stone sets, each with 16 patterns. Cycle variants with Left Ctrl and the mouse wheel.</p></div>
+<div class="card"><h3>Lighting and building</h3><p>Three Flat Lamps for walls, floors and ceilings, plus Aurora blocks, Garden Soil and a Booster pad.</p></div>
+<div class="card"><h3>Tools</h3><p>Craft on the go with the Ofanix, place torches with the Terrain Eater, and gather ore blocks with the Totem Tool.</p></div>
+<div class="card"><h3>Extras</h3><p>Mini Coal and Mini Charcoal each smelt one item. Optional GuideME adds an in-game guide in English and Chinese.</p></div>
+</div></div></section>
+<section class="band" id="gallery"><div class="wrap"><h2>Screenshots</h2><div class="gal">
+<figure class="wide"><img src="images/glaxx.png" width="2240" height="1260" alt="Translucent Glaxx blocks beside blue patterned stone and colored masonry." loading="lazy"><figcaption>Translucent Glaxx blocks beside blue patterned stone and colored masonry.</figcaption></figure>
+<figure class="wide"><img src="images/flat-lamps.png" width="2240" height="1260" alt="Three wall-mounted Flat Lamp variants and a lit panel on an Aurora block." loading="lazy"><figcaption>Three wall-mounted Flat Lamp variants and a lit panel on an Aurora block.</figcaption></figure>
+</div></div></section>
+<section class="band" id="release-compatibility"><div class="wrap" style="max-width:1240px"><div style="max-width:760px"><h2>Release compatibility</h2><p class="note">This alpha targets Sunrise Dev <code>814d486</code> (Minecraft 26.3). Garden Soil supports wheat and saplings. Sugar cane, cactus and bamboo depend on <a href="https://github.com/sunrise-org/sunrise/issues/7250">Sunrise #7250</a>. GuideME compatibility and mob spawn prevention remain unverified on this build.</p></div></div></section>
+<section class="band" id="perf"><div class="wrap" style="max-width:1240px"><div style="max-width:760px"><h2>Performance</h2><p class="note">Three matched Windows runs on Dev 814d486. The white line marks the 0.1 ms budget.</p>
+<div class="meter"><div class="row"><span>Client CPU per frame, active</span><span>+0.038 ms</span></div><div class="track" aria-hidden="true"><div class="fill" style="width:23.75%"></div><div class="budget" style="left:62.5%"></div></div></div>
+<div class="meter"><div class="row"><span>Server per tick, active</span><span>+0.108 ms</span></div><div class="track" aria-hidden="true"><div class="fill" style="width:67.5%"></div><div class="budget" style="left:62.5%"></div></div></div>
+<p class="note">With tracing enabled, render-thread CPU averaged +0.662 ms/frame. The longest active CPU frame was 7.30 ms with Ztones and 6.55 ms in control. The source of the spikes and the 1 ms hitch target remain unverified.</p>
+</div></div></section>
+<section class="band" id="about"><div class="wrap prose"><h2>About</h2><p>A port of <a href="https://github.com/GTNewHorizons/Ztones-Unofficial">Ztones-Unofficial</a> by OneEyeMaker, based on riciJak's original Ztones. The Sunrise port uses an MIT-licensed rewrite and newly drawn textures. See <code>LICENSE</code> and <code>NOTICE</code>.</p></div></section>
+<footer class="band"><div class="wrap"><span>Ztones by Joeypc6</span><span><a href="https://github.com/Joeypc6/Ztones-Sunrise">GitHub</a> · built for <a href="https://playsunrise.net">Sunrise</a> · <a href="/">All Sunrise ports</a></span></div></footer>
+</body></html>
