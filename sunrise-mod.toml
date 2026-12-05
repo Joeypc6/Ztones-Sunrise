@@ -1,6 +1,6 @@
 id = "ztones"
 name = "Ztones"
-version = "1.0.0-alpha.1"
+version = "1.0.0-alpha.2"
 description = "36 kinds of decorative stone in 16 patterns each, flat lamps, a booster pad, garden soil and odd tools (the Ofanix pocket crafting table, Terrain Eater, Totem Tool). A port of Ztones (GTNH's Ztones-Unofficial, MIT) to Sunrise."
 authors = ["Joeypc6", "OneEyeMaker", "riciJak"]
 side = "both"

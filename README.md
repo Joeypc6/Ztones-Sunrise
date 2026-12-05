@@ -1,5 +1,7 @@
 # Ztones for Sunrise
 
+![Ztones icon](icon.png)
+
 A port of **Ztones** to [Sunrise](https://github.com/sunrise-org/sunrise) (Minecraft 26.3), from GT New Horizons'
 1.7.10 rewrite, [Ztones-Unofficial](https://github.com/GTNewHorizons/Ztones-Unofficial) (MIT).
 
@@ -14,6 +16,13 @@ the 0.1 ms budget. Mean active client CPU time was 0.038 ms/frame above control 
 was 0.662 ms/frame above control. The 1 ms hitch target
 remains unverified. The longest active CPU frame was 7.30 ms with Ztones and 6.55 ms in control across
 the runs. The test did not isolate the source of the spikes or the server overage.
+
+## Parity and known issues
+
+**29% of the Java mod** by the [parity audit](PARITY.md) (27 of 92 rows verified the same). Most of the rest is not yet
+tested in game. The main differences: there is no config file or Chisel integration, recipes take vanilla ingredients
+only, the textures and the booster sound are new, the Booster sits on any block, and crops on Garden Soil grow at the
+normal slow rate. `PARITY.md` lists every row.
 
 ## What's in it
 
